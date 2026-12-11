@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/DullVentura/agentquest-free-first-week/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/DullVentura/agentquest-free-first-week/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence to grow AgentQuest: sponsor the tiny gas for a new wallet's badge mint and first seven daily check-ins, so an empty BNB balance never blocks day one.
+One sentence to grow AgentQuest: put a 'streak with me' link on every badge profile, so every holder recruits a newcomer and both return daily to keep their paired badges lit.
 
 ## Run it
 
