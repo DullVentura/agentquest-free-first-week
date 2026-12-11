@@ -8,9 +8,10 @@ Gate: UTF-8 text of 1 to 240 characters, one sentence.
 import os
 
 SENTENCE = (
-    "Sponsor the tiny gas for a new wallet's badge mint and first seven "
-    "daily check-ins, so an empty BNB balance never blocks day one and "
-    "the free week carries each newcomer to the 7-day badge."
+    "Put a 'streak with me' link on every badge profile: a visitor mints "
+    "to pair badges with the owner, and both badges stay lit only on days "
+    "both check in, so every holder recruits a newcomer and returns daily "
+    "for their partner."
 )
 
 
